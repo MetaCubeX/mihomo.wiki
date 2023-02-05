@@ -1,4 +1,4 @@
-# Table of Contents
+
 1. [General](#General)
 2. [Tun](#Tun)
 3. [ebpf](#ebpf)
@@ -10,3 +10,4 @@
 9. [Proxie groups](#Proxy-groups)
 10. [Rules](#rules)
 11. [Listeners](#listeners)
+12. [How to use debug api](https://github.com/MetaCubeX/Clash.Meta/wiki/How-to-use-debug-api)
