@@ -32,11 +32,7 @@ ipv6:true # 开启 IPv6 总开关，关闭阻断所有 IPv6 链接和屏蔽 DNS 
 tls:
   certificate:string # 证书 PEM 格式，或者 证书的路径
   private-key:string # 证书对应的私钥 PEM 格式，或者私钥路径
-  # 自定义证书验证，将加入 Clash 证书验证中，绝大多数 TLS 相关支持，如：DNS
-  # 可用于自定义证书的验证
-  custom-certificates:
-    - certificate:string # 证书 PEM 格式，或者 证书的路径
-      private-key:string # 证书对应的私钥 PEM 格式，或者私钥路径
+
 
 external-controller:0.0.0.0:9093 # RESTful API 监听地址
 external-controller-tls:0.0.0.0:9443 # RESTful API HTTPS 监听地址，需要配置 tls 部分配置文件
