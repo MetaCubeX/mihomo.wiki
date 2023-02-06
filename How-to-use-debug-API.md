@@ -1,6 +1,6 @@
 ### Get this repo
 ```
-git clone -b alpha https://github.com/MetaCubeX/Clash.Meta.git clash-meta
+git clone -b Alpha https://github.com/MetaCubeX/Clash.Meta.git clash-meta
 cd clash-meta
 ```
 
