@@ -1,4 +1,4 @@
-这是一个使用 [Alpha](https://github.com/MetaCubeX/Clash.Meta/tree/Alpha) 分支的配置文件示例，完整配置见[此处]。(https://github.com/MetaCubeX/Clash.Meta/blob/Alpha/docs/config.yaml)
+这是一个使用 [Alpha](https://github.com/MetaCubeX/Clash.Meta/tree/Alpha) 分支的配置文件示例，完整配置见[此处](https://github.com/MetaCubeX/Clash.Meta/blob/Alpha/docs/config.yaml)。
 ## General
 ```yaml
 # port:7890 # HTTP(S) 代理服务器端口
