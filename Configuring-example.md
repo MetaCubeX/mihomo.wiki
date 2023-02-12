@@ -218,6 +218,11 @@ dns:
     - https://dns.cloudflare.com/dns-query
     - https://doh.opendns.com/dns-query
     - https://doh.dns.sb/dns-query
+    - https://[2001:4860:4860::8888]/dns-query
+    - https://[2001:4860:4860::8844]/dns-query
+    - https://[2001:4860:4860::6464]/dns-query
+    - https://[2001:4860:4860::64]/dns-query
+
     # - 114.114.114.114 # default value
     # - 8.8.8.8 # default value
     # - tls://223.5.5.5:853 # DNS over TLS
