@@ -46,8 +46,8 @@ external-ui:/path/to/ui/folder # 配置 WEB UI 目录，使用 http://{{external
 #  global-client-fingerprint: 全局 TLS 指纹，优先低于 proxy 内的 client-fingerprint
 #  accepts "chrome","firefox","safari","ios","random","none" options.
 #  Utls is currently support TLS transport in TCP/grpc/WS/HTTP for VLESS/Vmess and trojan.
-
 global-client-fingerprint: chrome
+
 # routing-mark:6666 # 配置 fwmark 仅用于 Linux
 experimental:
 
