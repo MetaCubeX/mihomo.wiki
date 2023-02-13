@@ -24,3 +24,4 @@
   - [ss-config:](#ss-config)
   - [vmess-config:](#vmess-config)
   - [tuic 服务器入口](#tuic-服务器入口)
+- [Debug API](https://github.com/MetaCubeX/Clash.Meta/wiki/How-to-use-debug-API)
