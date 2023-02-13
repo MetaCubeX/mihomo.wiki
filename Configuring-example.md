@@ -298,8 +298,8 @@ dns:
   #     # TP-Link router
   #   - tplinkwifi.net
   #     # Windows
-  #   - msftconnecttest.com
-  #   - msftncsi.com
+  #   - “+.msftconnecttest.com”
+  #   - “+.msftncsi.com”
   #     # 中興路由器
   #   - zte.home
   #     # Stun Services
