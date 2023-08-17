@@ -1,5 +1,5 @@
 ### alpha 和 meta 分支的区别
-alpha分支为最新提交分支，meta分支每隔一段时间会合并alpha分支的代码，meta分支不一定比alpha分支更稳定。
+alpha分支为最新提交分支，meta分支每隔一段时间合并alpha分支的代码，meta分支不一定比alpha分支更稳定。
 
 
 ### 我应该下载哪一个文件？
