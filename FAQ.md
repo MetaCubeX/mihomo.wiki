@@ -22,7 +22,9 @@ release 中，包的文件名中包含了多个信息，包括
 
 👉[在此了解](https://go.dev/doc/go1.20#ports)更多关于Golang1.20版本的系统兼容性信息
 
-对于macos用户：根据[go wiki](https://go.dev/doc/go1.25#darwin)，go1.25开始不再支持macos11，请macos11用户下载带有`go124`标签的二进制文件，macos10.15用户下载带有`go122`标签的二进制文件，macoc10.13用户下载带有`go120`标签的二进制文件
+~~对于macos用户：根据[go wiki](https://go.dev/doc/go1.25#darwin)，go1.25开始不再支持macos11，请macos11用户下载带有`go124`标签的二进制文件，macos10.15用户下载带有`go122`标签的二进制文件，macoc10.13用户下载带有`go120`标签的二进制文件~~
+
+对于macos用户：目前官方构建的所有版本均支持macos10.13及更高版本的系统（非官方构建不保证这一点，我们通过维护[自己fork版本的golang](https://github.com/MetaCubeX/go)来编译）
 
 对于windows用户：目前官方构建的所有版本均支持win7及更高版本的系统（非官方构建不保证这一点，我们通过维护[自己fork版本的golang](https://github.com/MetaCubeX/go)来编译）
 
@@ -50,7 +52,9 @@ Check details between different architectural levels [here](https://go.dev/wiki/
 
 Check details of system compatibility information about Golang version 1.20 [here](https://go.dev/doc/go1.20#ports).
 
-For macOS users: According to the [Go wiki](https://go.dev/doc/go1.25#darwin), Go 1.25 no longer supports macOS 11. macOS 11 users are advised to download the binary with the `go124` tag, macOS 10.15 users are advised to download the binary with the `go122` tag, and macOS 10.13 users are advised to download the binary with the `go120` tag.
+~~For macOS users: According to the [Go wiki](https://go.dev/doc/go1.25#darwin), Go 1.25 no longer supports macOS 11. macOS 11 users are advised to download the binary with the `go124` tag, macOS 10.15 users are advised to download the binary with the `go122` tag, and macOS 10.13 users are advised to download the binary with the `go120` tag.~~
+
+For macOS users: Currently, all official builds support macOS 10.13 and later (Unofficial builds are not guaranteed to support this; we maintain [our own forked version of Golang](https://github.com/MetaCubeX/go) for compiling.)
 
 For Windows users: Currently, all official builds support Windows 7 and higher. (Unofficial builds are not guaranteed to support this; we maintain [our own forked version of Golang](https://github.com/MetaCubeX/go) for compiling.)
 
